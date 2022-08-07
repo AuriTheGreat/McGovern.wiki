@@ -14,7 +14,7 @@ The variables are checked in the order they are written.
 They are described by the scenario creators in the variables.txt file.
 ## Simple Composite Variables
 These are the variables that only contain a single period in them:
-* {party}.leader
+* {party}.leader/power
 ## Complex Composite Variables
 These are the variables that only contain two periods in them:
 * {issue}.{region}.mean/variance/importance
