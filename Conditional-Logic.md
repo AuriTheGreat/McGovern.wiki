@@ -17,7 +17,7 @@ These are the variables that only contain a single period in them:
 * {party}.leader/power
 ## Complex Composite Variables
 These are the variables that only contain two periods in them:
-* {issue}.{region}.mean/variance/importance
-* {issue}.{party}.mean/variance
-* {population}.{party}.appeal
-* {population}.{region}.influence
+* {region}.{issue}.mean/variance/importance
+* {region}.{population}.influence
+* {party}.{issue}.mean/variance
+* {party}.{population}.appeal
